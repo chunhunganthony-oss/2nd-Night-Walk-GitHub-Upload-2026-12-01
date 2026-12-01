@@ -2,7 +2,7 @@
 
 A small boy. A long way home. Ten darkly playful puzzle chapters.
 
-**[Play online](https://chunhunganthony-oss.github.io/night-walk/)** · **[Install / download](https://chunhunganthony-oss.github.io/night-walk/install.html)**
+**[Play online](https://chunhunganthony-oss.github.io/2nd-Night-Walk-GitHub-Upload-2026-12-01/)** · **[Install / download](https://chunhunganthony-oss.github.io/2nd-Night-Walk-GitHub-Upload-2026-12-01/install.html)**
 
 ## Play
 
